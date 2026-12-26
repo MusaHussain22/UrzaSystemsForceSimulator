@@ -1,0 +1,8 @@
+.venv/
+exports/
+__pycache__/
+*.pyc
+user_config.json
+diagnose.py
+diagnose.txt
+Diagnose.bat

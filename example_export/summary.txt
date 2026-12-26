@@ -1,0 +1,38 @@
+Helmet electrode pusher - export 20261225_194754
+
+Lengths in mm, forces in N. World frame: X = wearer's right, Y = front, Z = up.
+
+Electrode Cyton    Arm         Filament             t  depth click   gap   force  stop
+Fz        N7P      cantilever  PETG               1.7   18.0     0  14.0    1.42     4
+Cz        N6P      bow         TPU 95A            2.6   18.0     0  14.0    1.50     2
+REF       SRB2     bow         TPU 95A            2.4   18.0     0  14.0    1.60     1
+Pz        N5P      bow         TPU 95A            2.1   18.0     0  14.0    1.56     2
+O1        N8P      cantilever  PETG               3.1   18.0     0  14.0    1.47     4
+O2        N1P      cantilever  PETG               3.0   18.0     0  14.0    1.54     3
+GND       BIAS     cantilever  PETG               4.2   18.0     0  14.0    1.48     4
+GND_L     (dummy)  cantilever  PETG               4.4   18.0     0  14.0    1.51     3
+
+Target force 1.5 N, limit 3.0 N, click range 4 mm, arm width 12.0 mm, print lines along, rigid parts in petg.
+
+Print notes:
+  Hub          PETG           Print with the curved top (glue face) up on supports, or underside up; rigid filament.
+  Arm_Fz       PETG           Print lying on its side (as modelled, +Z up) so the lines run along the arm. No supports.
+  Cup_Fz       PETG           Print with the ridged blade's outer face on the bed (ridges face up); turn supports on for the other blade and the wall.
+  Arm_Cz       TPU 95A        Print lying on its side (as modelled, +Z up) so the lines run along the arm. No supports.
+  Cup_Cz       PETG           Print with the ridged blade's outer face on the bed (ridges face up); turn supports on for the other blade and the wall.
+  Arm_REF      TPU 95A        Print lying on its side (as modelled, +Z up) so the lines run along the arm. No supports.
+  Cup_REF      PETG           Print with the ridged blade's outer face on the bed (ridges face up); turn supports on for the other blade and the wall.
+  Arm_Pz       TPU 95A        Print lying on its side (as modelled, +Z up) so the lines run along the arm. No supports.
+  Cup_Pz       PETG           Print with the ridged blade's outer face on the bed (ridges face up); turn supports on for the other blade and the wall.
+  Arm_O1       PETG           Print lying on its side (as modelled, +Z up) so the lines run along the arm. No supports.
+  Cup_O1       PETG           Print with the ridged blade's outer face on the bed (ridges face up); turn supports on for the other blade and the wall.
+  Arm_O2       PETG           Print lying on its side (as modelled, +Z up) so the lines run along the arm. No supports.
+  Cup_O2       PETG           Print with the ridged blade's outer face on the bed (ridges face up); turn supports on for the other blade and the wall.
+  Arm_GND      PETG           Print lying on its side (as modelled, +Z up) so the lines run along the arm. No supports.
+  Cup_GND      PETG           Print with the ridged blade's outer face on the bed (ridges face up); turn supports on for the other blade and the wall.
+  Arm_GND_L    PETG           Print lying on its side (as modelled, +Z up) so the lines run along the arm. No supports.
+  Cup_GND_L    PETG           Print with the ridged blade's outer face on the bed (ridges face up); turn supports on for the other blade and the wall.
+  Puck_GND_L   PETG           Print flat end down.
+  Coupon       each arm filament Print on its side exactly like the arms (same filament, same settings).
+
+config.json in this folder is the exact design; to load it, copy it over user_config.json in the project root.

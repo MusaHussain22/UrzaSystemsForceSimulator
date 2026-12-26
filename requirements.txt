@@ -1,0 +1,16 @@
+# Helmet Electrode Pusher - runtime libraries.
+# Installed into .venv by Start-Helmet-Pusher.bat / Start-Helmet-Pusher.command
+# (the launchers re-run pip only when this file changes).
+#
+# Needs 64-bit Python 3.11 - 3.14.  Checked on PyPI, December 2026:
+#   cadquery 2.8.0 requires Python >= 3.11 and cadquery-ocp >= 7.9.3.1, < 8.0;
+#   cadquery-ocp 7.9.3.1.1 (and its pinned vtk 9.6.2) ship wheels for CPython 3.10 - 3.14 on
+#   Windows x64, macOS 11+ Intel, macOS 11+ Apple silicon and Linux x86_64 / aarch64.
+#   There are no wheels for 32-bit Windows or Windows-on-ARM Python.
+# The app was developed and tested on Python 3.13 with cadquery 2.8.0.
+
+numpy>=2.0
+scipy>=1.13
+shapely>=2.1
+# pusher/cad/build.py talks to the OCP kernel directly; stay on the 2.8 line (OCP 7.9).
+cadquery>=2.8,<2.9

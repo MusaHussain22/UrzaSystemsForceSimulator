@@ -1,0 +1,83 @@
+[
+ {
+  "name": "shell",
+  "color": "#3d4147",
+  "opacity": 0.35,
+  "v_off": 0,
+  "v_count": 17750,
+  "t_off": 213000,
+  "t_count": 36000
+ },
+ {
+  "name": "head",
+  "color": "#c9a58c",
+  "opacity": 1.0,
+  "v_off": 645000,
+  "v_count": 8002,
+  "t_off": 741024,
+  "t_count": 16000
+ },
+ {
+  "name": "pads",
+  "color": "#4f8f5b",
+  "opacity": 0.45,
+  "v_off": 933024,
+  "v_count": 4495,
+  "t_off": 986964,
+  "t_count": 8998
+ },
+ {
+  "name": "backers",
+  "color": "#c98a2b",
+  "opacity": 0.45,
+  "v_off": 1094940,
+  "v_count": 2492,
+  "t_off": 1124844,
+  "t_count": 5000
+ },
+ {
+  "name": "leads",
+  "color": "#b03030",
+  "opacity": 1.0,
+  "v_off": 1184844,
+  "v_count": 10474,
+  "t_off": 1310532,
+  "t_count": 20857
+ },
+ {
+  "name": "cyton_pod",
+  "color": "#6b6f2a",
+  "opacity": 1.0,
+  "v_off": 1560816,
+  "v_count": 1990,
+  "t_off": 1584696,
+  "t_count": 4000
+ },
+ {
+  "name": "electrode_local/Cartridge_D22.5",
+  "color": "#2b3a8c",
+  "opacity": 1.0,
+  "v_off": 1632696,
+  "v_count": 740,
+  "t_off": 1641576,
+  "t_count": 1500
+ },
+ {
+  "name": "electrode_local/Hydrogel",
+  "color": "#3fb6e8",
+  "opacity": 1.0,
+  "v_off": 1659576,
+  "v_count": 619,
+  "t_off": 1667004,
+  "t_count": 1290
+ },
+ {
+  "name": "electrode_local/Silicone_Ring",
+  "color": "#8a3fa0",
+  "opacity": 1.0,
+  "v_off": 1682484,
+  "v_count": 400,
+  "t_off": 1687284,
+  "t_count": 800
+ }
+]
